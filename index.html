@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1 Ano de Nós: Théo e Vitória Kelly</title>
+    <!-- Google Fonts: Playfair Display (Serifada Clássica) & Inter (Sem Serif Limpa) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="modal-active">
+    <!-- Modal Interativo de Entrada (Botão Fujão) -->
+    <div id="entrance-modal" class="entrance-modal">
+        <div class="modal-content glass-panel">
+            <h2 class="serif-title">Vitória Kelly...</h2>
+            <p>Você aceita passar muitos e muitos anos ao meu lado?</p>
+            <div class="modal-buttons">
+                <button id="btn-yes" class="btn-yes">Sim ❤️</button>
+                <button id="btn-no" class="btn-no">Não</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Canvas para Partículas flutuantes no fundo -->
+    <canvas id="particles"></canvas>
+
+    <!-- Seção 1: Hero (Capa com Parallax) -->
+    <header id="hero" class="section">
+        <div class="hero-content glass-panel">
+            <h1 class="serif-title">1 Ano de Nós</h1>
+            <h2 class="serif-subtitle">Théo e Vitória Kelly</h2>
+            <p class="hero-text">Uma jornada de amor, cumplicidade e momentos inesquecíveis.</p>
+
+            <!-- Contador em Tempo Real -->
+            <p class="hero-text time-label">Tempo que já vivemos juntos:</p>
+            <div id="countdown" class="countdown">
+                <div class="time-box">
+                    <span id="years">00</span>
+                    <span class="label">Anos</span>
+                </div>
+                <div class="time-box">
+                    <span id="months">00</span>
+                    <span class="label">Meses</span>
+                </div>
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <span class="label">Dias</span>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <span class="label">Horas</span>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <span class="label">Minutos</span>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <span class="label">Segundos</span>
+                </div>
+            </div>
+
+            <!-- Indicador para Rolagem -->
+            <div class="scroll-indicator">
+                <span>Nossa História</span>
+                <div class="arrow-down"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção 2: Nossa História (Cards Interativos 3D) -->
+    <section id="history" class="section">
+        <div class="container">
+            <h2 class="section-title serif-title">Nossa História</h2>
+            <div class="cards-grid">
+
+                <!-- Card 1 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="icon">✨</div>
+                            <h3>O Início</h3>
+                            <p>O dia em que tudo mudou</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Foi ali que nossos olhares se cruzaram de um jeito diferente, e eu soube que você seria
+                                especial na minha vida.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 (Rivalidade) -->
+                <div class="flip-card" id="card-rivalry">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="icon">⚽</div>
+                            <h3>Rivalidade e Amor</h3>
+                            <p>Corinthians x São Paulo</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Eu louco pelo Timão, você Tricolor de coração. Mas no fim do jogo, o nosso amor é sempre
+                                o maior campeão!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="icon">🥂</div>
+                            <h3>Nosso Futuro</h3>
+                            <p>O que vem por aí</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Um ano é apenas o primeiro capítulo de uma história linda que estamos construindo juntos.
+                                Te amo!</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3: Mural de Fotos (Masonry) -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2 class="section-title serif-title">Momentos Inesquecíveis</h2>
+            <div class="masonry">
+                <!-- Imagens estilo Polaroid -->
+                <div class="polaroid"><img src="img/foto1.jpeg" alt="Momento 1">
+                    <div class="polaroid-caption">Amor</div>
+                </div>
+                <div class="polaroid"><img src="img/foto2.jpeg" alt="Momento 2">
+                    <div class="polaroid-caption">Cumplicidade</div>
+                </div>
+                <div class="polaroid"><img src="img/foto3.jpeg" alt="Momento 3">
+                    <div class="polaroid-caption">Paixão</div>
+                </div>
+                <div class="polaroid"><img src="img/foto4.jpeg" alt="Momento 4">
+                    <div class="polaroid-caption">Parceria</div>
+                </div>
+                <div class="polaroid"><img src="img/foto5.jpeg" alt="Momento 5">
+                    <div class="polaroid-caption">Carinho</div>
+                </div>
+                <div class="polaroid"><img src="img/foto6.jpeg" alt="Momento 6">
+                    <div class="polaroid-caption">Respeito</div>
+                </div>
+                <div class="polaroid"><img src="img/foto7.jpeg" alt="Momento 7">
+                    <div class="polaroid-caption">Sorrisos</div>
+                </div>
+                <div class="polaroid"><img src="img/foto8.jpeg" alt="Momento 8">
+                    <div class="polaroid-caption">Felicidade</div>
+                </div>
+                <div class="polaroid"><img src="img/foto9.jpeg" alt="Momento 9">
+                    <div class="polaroid-caption">Abraços</div>
+                </div>
+                <div class="polaroid"><img src="img/foto10.jpeg" alt="Momento 10">
+                    <div class="polaroid-caption">Confiança</div>
+                </div>
+                <div class="polaroid"><img src="img/foto11.jpeg" alt="Momento 11">
+                    <div class="polaroid-caption">Sonhos</div>
+                </div>
+                <div class="polaroid"><img src="img/foto12.jpeg" alt="Momento 12">
+                    <div class="polaroid-caption">Futuro</div>
+                </div>
+                <div class="polaroid"><img src="img/foto13.jpeg" alt="Momento 13">
+                    <div class="polaroid-caption">Alegria</div>
+                </div>
+                <div class="polaroid"><img src="img/foto14.jpeg" alt="Momento 14">
+                    <div class="polaroid-caption">Companheirismo</div>
+                </div>
+                <div class="polaroid"><img src="img/foto15.jpeg" alt="Momento 15">
+                    <div class="polaroid-caption">Saudade</div>
+                </div>
+                <div class="polaroid"><img src="img/foto16.jpeg" alt="Momento 16">
+                    <div class="polaroid-caption">Eternidade</div>
+                </div>
+                <div class="polaroid"><img src="img/foto17.jpeg" alt="Momento 17">
+                    <div class="polaroid-caption">Destino</div>
+                </div>
+                <div class="polaroid"><img src="img/foto18.jpeg" alt="Momento 18">
+                    <div class="polaroid-caption">Paz</div>
+                </div>
+                <div class="polaroid"><img src="img/foto19.jpeg" alt="Momento 19">
+                    <div class="polaroid-caption">Beijos</div>
+                </div>
+                <div class="polaroid"><img src="img/foto20.jpeg" alt="Momento 20">
+                    <div class="polaroid-caption">Vida</div>
+                </div>
+                <div class="polaroid"><img src="img/foto21.jpeg" alt="Momento 21">
+                    <div class="polaroid-caption">Luz</div>
+                </div>
+                <div class="polaroid"><img src="img/foto22.jpeg" alt="Momento 22">
+                    <div class="polaroid-caption">História</div>
+                </div>
+                <div class="polaroid"><img src="img/foto23.jpeg" alt="Momento 23">
+                    <div class="polaroid-caption">Nós</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 4: Carta de Amor -->
+    <section id="letter" class="section">
+        <div class="container">
+            <div class="letter-paper glass-panel">
+                <div id="typewriter-container">
+                    <!-- O texto será injetado pelo JavaScript -->
+                </div>
+                <br>
+                <div id="typewriter-signature" style="opacity: 0; transition: opacity 2s ease;">
+                    <p class="signature">Com todo o meu amor,</p>
+                    <p class="signature-name">Théo Comparetti</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img id="lightbox-img" src="" alt="Fullscreen">
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Para sempre sua dupla. Quebradeira 🖤 Vitoria Kelly</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
